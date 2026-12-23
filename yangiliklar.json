@@ -1,0 +1,167 @@
+[
+{
+  "model": "newsapp.newsmodel",
+  "pk": 1,
+  "fields": {
+    "title": "O'zbekistonda yosh dasturchilar uchun yangi imkoniyatlar kengaymoqda",
+    "body": "Mamlakatimizda axborot texnologiyalariga qiziqish yil sayin ortib bormoqda. Yoshlar dasturlash, veb-sayt yaratish va mobil ilovalar ishlab chiqishni o'rganmoqda.\r\n\r\nMutaxassislarning aytishicha, bugungi kunda dasturlashni bilish nafaqat yaxshi kasb, balki o'z g'oyasini amalga oshirish uchun ham katta imkoniyatdir. Birgina kompyuter va internet orqali dunyoning istalgan nuqtasi bilan ishlash mumkin.\r\n\r\nAyniqsa, Python va Django kabi texnologiyalar boshlovchilar uchun qulay hisoblanadi. Ular yordamida yangiliklar sayti, internet do'kon va turli xizmatlarni yaratish mumkin.",
+    "image": "news/qara-bualrni-rasmlarini-ber-qani-alohida-alhida.webp",
+    "category": "texnologiya",
+    "created_at": "2026-12-23T07:06:57.889Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 2,
+  "fields": {
+    "title": "Sun'iy intellekt kundalik hayotimizga kirib kelmoqda",
+    "body": "Sun'iy intellekt endi faqat katta kompaniyalar uchun emas. U telefonlarimizda, tarjima dasturlarida, rasm va matn yaratishda ham ishlatilmoqda.\r\n\r\nMutaxassislar kelajakda ko'plab kasblar sun'iy intellekt bilan bog'liq bo'lishini aytmoqda. Shuning uchun yoshlar uchun yangi texnologiyalarni o'rganish muhim bo'lib bormoqda.",
+    "image": "news/qara-bualrni-rasmlarini-ber-qani-alohida-alhida-1.webp",
+    "category": "texnologiya",
+    "created_at": "2026-12-23T07:06:57.889Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 3,
+  "fields": {
+    "title": "Yosh futbolchilar katta maydon sari intilmoqda",
+    "body": "Futbol mamlakatimizdagi eng sevimli sport turlaridan biri bo'lib qolmoqda. Har kuni minglab yoshlar maydonlarda mashq qilib, katta musobaqalarda qatnashishni orzu qiladi.\r\n\r\nMurabbiylarning fikricha, muvaffaqiyatning siri faqat iste'dodda emas. Intizom, muntazam mashq va jamoa bilan ishlash ham g'alabaning muhim qismidir.",
+    "image": "news/qara-bualrni-rasmlarini-ber-qani-alohida-alhida-2.webp",
+    "category": "sport",
+    "created_at": "2026-12-23T07:06:57.889Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 4,
+  "fields": {
+    "title": "Katta shaharlarda transport qulayligi oshirilmoqda",
+    "body": "Shaharlarda aholi soni ortgani sari qulay transportga ehtiyoj ham kuchaymoqda. Avtobus va metro yo'nalishlarining ko'payishi odamlarning vaqtini tejaydi.\r\n\r\nYangi yo'llar va bekatlar nafaqat harakatni tezlashtiradi, balki shahar hayotini ham yanada qulay qiladi.",
+    "image": "news/qara-bualrni-rasmlarini-ber-qani-alohida-alhida-3.webp",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T07:06:57.889Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 5,
+  "fields": {
+    "title": "Kitob o'qish odati yoshlar orasida qayta kuchaymoqda",
+    "body": "Telefon va ijtimoiy tarmoqlar kuchaygan davrda ham kitob o'qishga qiziqish yo'qolmayapti. Yoshlar badiiy asarlar, psixologiya va biznes haqidagi kitoblarni ko'proq o'qimoqda.\r\n\r\nKitob insonning fikrlashini kengaytiradi, so'z boyligini oshiradi va yangi g'oyalar beradi. Kuniga atigi yigirma daqiqa o'qish ham katta o'zgarish qilishi mumkin.",
+    "image": "news/qara-bualrni-rasmlarini-ber-qani-alohida-alhida-4.webp",
+    "category": "madaniyat",
+    "created_at": "2026-12-23T07:06:57.889Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 6,
+  "fields": {
+    "title": "Yaqin kunlarda havo harorati o'zgarib turadi",
+    "body": "Sinoptiklarning ma'lumotiga ko'ra, yaqin kunlarda havo harorati kunduzi iliq, kechasi esa salqin bo'lishi mumkin.\r\n\r\nMutaxassislar ertalab va kechqurun yengil ustki kiyim olib yurishni tavsiya qilmoqda. Ob-havo o'zgarishi ayniqsa bolalar va keksalarga tez ta'sir qiladi.",
+    "image": "news/qara-bualrni-rasmlarini-ber-qani-alohida-alhida-5.webp",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T07:06:57.889Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 7,
+  "fields": {
+    "title": "Samarqandga kelayotgan sayyohlar soni yana oshdi",
+    "body": "Samarqandning Registon maydoni yana sayyohlar bilan gavjum. Kechki payt quyosh botayotganda tarixiy binolarning moviy gumbazlari alohida chiroyli ko'rinadi.\r\n\r\nShaharga kelayotgan mehmonlar soni yildan yilga oshib bormoqda. Sayyohlar eng ko'p Registon, Shohi Zinda va Bibixonim majmuasini tomosha qilishadi.\r\n\r\nMutaxassislarning aytishicha, turizm rivojlanishi mehmonxonalar, kafelar va hunarmandlar uchun ham yangi ish o'rinlari yaratmoqda.",
+    "image": "news/yangiliklar-qoshamiz-reasmlar-blan-ber-4.webp",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T07:34:53.181Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 8,
+  "fields": {
+    "title": "Yosh dasturchilar o'zbek tilida ishlaydigan sun'iy intellekt yaratmoqda",
+    "body": "Yosh dasturchilar jamoasi o'zbek tilini tushunadigan sun'iy intellekt dasturi ustida ishlamoqda. Dastur savollarga o'zbekcha javob beradi va o'quvchilarga darslarda yordam beradi.\r\n\r\nJamoa a'zolarining aytishicha, eng qiyin qismi o'zbek tilidagi so'zlarni to'g'ri tushunish bo'lgan. Hozir dastur minglab savollarga javob bera oladi.\r\n\r\nKelajakda bu texnologiyani maktablar va o'quv markazlarida ishlatish rejalashtirilgan.",
+    "image": "news/yangiliklar-qoshamiz-reasmlar-blan-ber-3.webp",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T07:35:55.501Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 9,
+  "fields": {
+    "title": "Terma jamoa muxlislarni xursand qildi: stadionda katta bayram",
+    "body": "Futbol bo'yicha terma jamoa navbatdagi o'yinda g'alaba qozondi. Hal qiluvchi gol ikkinchi bo'limda urildi va stadiondagi muxlislar o'rnidan turib olqishladi.\r\n\r\nO'yindan keyin futbolchilar tribunaga yaqinlashib, muxlislarga minnatdorchilik bildirdi. Bayroqlar ko'targan muxlislar bayramni uzoq davom ettirdi.\r\n\r\nMurabbiy jamoa keyingi o'yinga ham shu ruh bilan tayyorlanishini aytdi.",
+    "image": "news/yangiliklar-qoshamiz-reasmlar-blan-ber-2.webp",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T07:36:39.034Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 10,
+  "fields": {
+    "title": "Shahar ko'chalariga yangi elektr avtobuslar chiqdi",
+    "body": "Shahar jamoat transportiga yangi elektr avtobuslar qo'shildi. Ular shovqinsiz harakatlanadi va havoni ifloslantirmaydi.\r\n\r\nAvtobuslarda konditsioner, telefon quvvatlagich va nogironlar uchun qulay kirish bor. Yo'lovchilar yangi transportni iliq kutib oldi.\r\n\r\nRejaga ko'ra, yaqin yillarda elektr avtobuslar soni yana ko'paytiriladi.",
+    "image": "news/yangiliklar-qoshamiz-reasmlar-blan-ber-1.webp",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T07:37:42.685Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 11,
+  "fields": {
+    "title": "Kitob yarmarkasiga minglab yoshlar keldi",
+    "body": "Shaharda katta kitob yarmarkasi bo'lib o'tdi. Yarmarkada yuzlab yangi kitoblar, bolalar adabiyoti va o'quv qo'llanmalari sotuvga qo'yildi.\r\n\r\nEng ko'p qiziqish badiiy kitoblar va dasturlash bo'yicha qo'llanmalarga bo'ldi. Yoshlar yozuvchilar bilan uchrashib, kitoblarga imzo oldi.\r\n\r\nTashkilotchilar bunday yarmarkalarni har yili o'tkazishni rejalashtirmoqda.",
+    "image": "news/yangiliklar-qoshamiz-reasmlar-blan-ber.webp",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T07:38:58.361Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 12,
+  "fields": {
+    "title": "Bozorlarda meva-sabzavot narxlari pasaya boshladi",
+    "body": "Yangi hosil bozorga chiqqani sababli meva va sabzavot narxlari pasaya boshladi. Ayniqsa pomidor, bodring va kartoshka arzonlashgani sezilmoqda.\r\n\r\nSotuvchilarning aytishicha, mahsulot ko'paygani uchun xaridorlar ham ko'paygan. Ertalab bozorda odam gavjum bo'ladi.\r\n\r\nMutaxassislar narxlar yana bir muddat barqaror turishini aytmoqda.",
+    "image": "news/iqsodiyot-bn-jaxonga.webp",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T07:45:55.124Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 14,
+  "fields": {
+    "title": "Samarqand",
+    "body": "Ajoyib shahar",
+    "image": "",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T08:40:55.868Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 15,
+  "fields": {
+    "title": "Toshkent",
+    "body": "chiroyli shaxar",
+    "image": "",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T08:58:31.094Z"
+  }
+},
+{
+  "model": "newsapp.newsmodel",
+  "pk": 16,
+  "fields": {
+    "title": "london",
+    "body": "ajoyib shaxar",
+    "image": "",
+    "category": "ozbekiston",
+    "created_at": "2026-12-23T08:59:06.646Z"
+  }
+}
+]

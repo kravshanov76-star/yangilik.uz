@@ -6,8 +6,20 @@ SECRET_KEY = 'django-insecure-ozingnikini-qoy'
 
 DEBUG = True
 
-ALLOWED_HOSTS = []
-
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "skimming-pork-scoured.ngrok-free.dev",
+    ".ngrok-free.dev",
+    ".ngrok-free.app",
+    ".ngrok.io",
+]
+CSRF_TRUSTED_ORIGINS = [
+    "https://skimming-pork-scoured.ngrok-free.dev",
+    "https://*.ngrok-free.dev",
+    "https://*.ngrok-free.app",
+    "https://*.ngrok.io",
+]
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
