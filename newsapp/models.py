@@ -1,5 +1,5 @@
+from django.conf import settings
 from django.db import models
-from django.utils import timezone
 
 class NewsModel(models.Model):
     CATEGORY_CHOICES = [
@@ -13,9 +13,20 @@ class NewsModel(models.Model):
 
     title = models.CharField(max_length=150)
     body = models.TextField()
-    image = models.ImageField(upload_to='news/', blank=True, null=True)
-    category = models.CharField(max_length=30, choices=CATEGORY_CHOICES, default='ozbekiston')
-    created_at = models.DateTimeField(default=timezone.now)
+    image = models.ImageField(upload_to='yangiliklar/', blank=True, null=True)
+    category = models.CharField(
+        max_length=20,
+        choices=CATEGORY_CHOICES,
+        default='ozbekiston',
+    )
+    author = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        on_delete=models.CASCADE,
+        null=True,
+        blank=True,
+        related_name='yangiliklar',
+    )
+    created_at = models.DateTimeField(auto_now_add=True)
 
     class Meta:
         ordering = ['-created_at']
