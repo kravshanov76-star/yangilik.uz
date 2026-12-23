@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yangilik.uz — So'nggi yangiliklar</title>
+<style>
+  :root{--fon:#eef2f8;--karta:#fff;--matn:#121826;--xira:#6b7486;--kok:#073b8f;--moviy:#1479ff;--qizil:#e91e35;--chiziq:#e5eaf3;--soya:0 18px 45px rgba(7,59,143,.13)}
+  body.qorongi{--fon:#080d18;--karta:#111a2b;--matn:#f3f6fc;--xira:#9aa7bd;--chiziq:#22314d;--soya:0 18px 45px rgba(0,0,0,.35)}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:radial-gradient(circle at top left,rgba(20,121,255,.16),transparent 34%),var(--fon);color:var(--matn);transition:.3s}
+  a{text-decoration:none;color:inherit}
+  .ichki{max-width:1220px;margin:0 auto;padding:0 16px}
+  .lenta{background:linear-gradient(90deg,#061f4d,#073b8f,#b80f27);color:#fff;overflow:hidden;white-space:nowrap;padding:9px 0;font-size:14px}
+  .lenta span{display:inline-block;padding-left:100%;animation:yur 30s linear infinite}
+  .lenta b{background:#fff;color:#c8102e;padding:3px 9px;border-radius:20px;margin-right:12px}
+  @keyframes yur{to{transform:translateX(-100%)}}
+  header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--karta) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--chiziq)}
+  .bosh{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+  .logo{font-size:40px;font-weight:950;letter-spacing:-2px;color:var(--kok)}
+  body.qorongi .logo{color:#fff}
+  .logo span{color:var(--qizil)}
+  .sana{color:var(--xira);font-size:14px;background:var(--karta);border:1px solid var(--chiziq);padding:9px 14px;border-radius:30px}
+  .ong{display:flex;gap:10px;align-items:center}
+  .rejim{width:44px;height:44px;border-radius:50%;border:1px solid var(--chiziq);background:var(--karta);color:var(--matn);cursor:pointer;font-size:19px}
+  .qoshish{background:linear-gradient(135deg,#ff334d,#b80f27);color:#fff;padding:13px 22px;border-radius:30px;font-weight:800;box-shadow:0 10px 24px rgba(233,30,53,.32);transition:.25s}
+  .qoshish:hover{transform:translateY(-2px)}
+  nav .ichki{display:flex;gap:9px;overflow-x:auto;padding:12px 16px}
+  nav a{padding:9px 17px;border-radius:30px;background:var(--karta);border:1px solid var(--chiziq);font-weight:700;font-size:15px;white-space:nowrap;transition:.2s}
+  nav a:hover,nav a.faol{background:linear-gradient(135deg,var(--kok),var(--moviy));color:#fff;border-color:transparent}
+  .bolim{display:flex;align-items:center;gap:13px;margin:34px 0 19px}
+  .bolim h1{font-size:27px;letter-spacing:-.7px}
+  .bolim .chiziq{flex:1;height:2px;background:linear-gradient(90deg,var(--moviy),transparent)}
+  .nuqta{width:12px;height:12px;border-radius:50%;background:var(--qizil);animation:ur 1.4s infinite}
+  @keyframes ur{50%{box-shadow:0 0 0 9px rgba(233,30,53,.14)}}
+  .yuqori{display:grid;grid-template-columns:2.05fr .95fr;gap:22px}
+  .katta{position:relative;min-height:500px;border-radius:26px;overflow:hidden;background:#0a1830;box-shadow:var(--soya);display:block}
+  .katta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}
+  .katta:hover img{transform:scale(1.07)}
+  .katta .soya{position:absolute;inset:0;background:linear-gradient(to top,rgba(2,8,24,.94) 4%,rgba(2,8,24,.34) 48%,transparent 72%)}
+  .katta .matn{position:absolute;left:0;right:0;bottom:0;padding:34px;color:#fff}
+  .belgi{display:inline-block;background:var(--qizil);padding:6px 13px;border-radius:30px;font-size:12px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:14px}
+  .vaqt{font-size:14px;margin-left:10px;vertical-align:2px}
+  .katta .vaqt{color:#d5e0f2}
+  .karta .vaqt{color:var(--xira);font-size:13px}
+  .katta h2{font-size:39px;line-height:1.16;letter-spacing:-1px;max-width:760px}
+  .katta p{color:#d5e0f2;line-height:1.6;margin-top:13px;font-size:16px;max-width:700px}
+  .oqish{display:inline-block;margin-top:19px;background:#fff;color:var(--kok);font-weight:900;padding:11px 21px;border-radius:30px}
+  .reyting{background:var(--karta);border:1px solid var(--chiziq);border-radius:26px;padding:24px;box-shadow:var(--soya)}
+  .reyting h3{font-size:20px;margin-bottom:6px}
+  .reyting a{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--chiziq);align-items:flex-start}
+  .reyting a:last-child{border-bottom:0}
+  .raqam{font-size:38px;font-weight:950;line-height:.95;color:transparent;-webkit-text-stroke:2px var(--moviy);min-width:38px}
+  .reyting a:first-of-type .raqam{color:var(--qizil);-webkit-text-stroke:2px var(--qizil)}
+  .reyting h4{font-size:16px;line-height:1.42}
+  .reyting a:hover h4{color:var(--moviy)}
+  .reyting .vaqt{color:var(--xira);font-size:13px;margin:5px 0 0}
+  .qator{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .karta{background:var(--karta);border:1px solid var(--chiziq);border-radius:24px;overflow:hidden;display:block;box-shadow:0 10px 28px rgba(7,59,143,.07);transition:.3s}
+  .karta:hover{transform:translateY(-7px);box-shadow:var(--soya)}
+  .karta .rasm{height:215px;overflow:hidden;position:relative}
+  .karta img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+  .karta:hover img{transform:scale(1.09)}
+  .karta .matn{padding:21px}
+  .karta h2{font-size:20px;line-height:1.36;letter-spacing:-.35px}
+  .karta:hover h2{color:var(--moviy)}
+  .karta p{color:var(--xira);font-size:14px;line-height:1.65;margin-top:10px}
+  .batafsil{display:inline-block;color:var(--qizil);font-weight:900;font-size:14px;margin-top:15px}
+  .rasmsiz{width:100%;height:100%;min-height:215px;background:linear-gradient(135deg,#073b8f,#1479ff 55%,#e91e35);display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;font-weight:950;letter-spacing:-1px}
+  .katta .rasmsiz{position:absolute;inset:0;font-size:52px}
+  .boshxabar{background:var(--karta);border:1px solid var(--chiziq);border-radius:24px;padding:65px 20px;text-align:center;color:var(--xira);font-size:18px}
+  footer{background:#060d1c;color:#9fb0ca;margin-top:65px;padding:48px 0 30px}
+  footer .logo{color:#fff;font-size:34px}
+  footer p{margin-top:12px;line-height:1.65;font-size:14px}
+  footer .past{border-top:1px solid #1c2c47;margin-top:30px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+  @media(max-width:920px){.yuqori{grid-template-columns:1fr}.qator{grid-template-columns:1fr 1fr}.katta{min-height:380px}.katta h2{font-size:29px}.sana{display:none}}
+  @media(max-width:580px){.qator{grid-template-columns:1fr}.logo{font-size:30px}.qoshish{padding:11px 15px;font-size:14px}.katta .matn{padding:23px}.katta h2{font-size:25px}}
+</style>
+</head>
+<body>
+
+<div class="lenta"><span><b>JONLI</b>{% for x in list_news %}{{ x.title }} &nbsp;•&nbsp; {% empty %}Bu bo'limda hozircha yangilik yo'q{% endfor %}</span></div>
+
+<header>
+  <div class="ichki bosh">
+    <a class="logo" href="{% url 'list' %}">Yangilik<span>.uz</span></a>
+    <span class="sana">{% now "d.m.Y" %}</span>
+    <div class="ong">
+      <button class="rejim" onclick="rejim()" title="Qorong'i rejim">◐</button>
+      <a class="qoshish" href="{% url 'create' %}">+ Yangilik kiritish</a>
+    </div>
+  </div>
+  <nav><div class="ichki">
+    <a class="{% if not request.GET.category %}faol{% endif %}" href="{% url 'list' %}">Bosh sahifa</a>
+    <a class="{% if request.GET.category == 'ozbekiston' %}faol{% endif %}" href="{% url 'list' %}?category=ozbekiston">O'zbekiston</a>
+    <a class="{% if request.GET.category == 'jahon' %}faol{% endif %}" href="{% url 'list' %}?category=jahon">Jahon</a>
+    <a class="{% if request.GET.category == 'iqtisodiyot' %}faol{% endif %}" href="{% url 'list' %}?category=iqtisodiyot">Iqtisodiyot</a>
+    <a class="{% if request.GET.category == 'sport' %}faol{% endif %}" href="{% url 'list' %}?category=sport">Sport</a>
+    <a class="{% if request.GET.category == 'texnologiya' %}faol{% endif %}" href="{% url 'list' %}?category=texnologiya">Texnologiya</a>
+    <a class="{% if request.GET.category == 'madaniyat' %}faol{% endif %}" href="{% url 'list' %}?category=madaniyat">Madaniyat</a>
+  </div></nav>
+</header>
+
+<div class="ichki">
+  <div class="bolim"><span class="nuqta"></span>
+    <h1>{% if request.GET.category %}{{ list_news.0.get_category_display|default:"Yangiliklar" }}{% else %}Asosiy yangiliklar{% endif %}</h1>
+    <span class="chiziq"></span>
+  </div>
+
+  {% if list_news %}
+  <div class="yuqori">
+    {% for x in list_news %}{% if forloop.first %}
+    <a class="katta" href="{% url 'detail' x.pk %}">
+      {% if x.image %}<img src="{{ x.image.url }}" alt="{{ x.title }}">{% else %}<div class="rasmsiz">Yangilik.uz</div>{% endif %}
+      <div class="soya"></div>
+      <div class="matn">
+        <span class="belgi">{{ x.get_category_display }}</span><span class="vaqt">{{ x.created_at|date:"d.m.Y, H:i" }}</span>
+        <h2>{{ x.title }}</h2>
+        <p>{{ x.body|truncatewords:24 }}</p>
+        <span class="oqish">O'qish →</span>
+      </div>
+    </a>
+    {% endif %}{% endfor %}
+
+    <div class="reyting">
+      <h3>Eng ko'p o'qilganlar</h3>
+      {% for x in list_news %}{% if forloop.counter <= 5 %}
+      <a href="{% url 'detail' x.pk %}">
+        <span class="raqam">{{ forloop.counter }}</span>
+        <div><h4>{{ x.title }}</h4><div class="vaqt">{{ x.created_at|date:"d.m.Y, H:i" }}</div></div>
+      </a>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+
+  <div class="bolim"><span class="nuqta"></span><h1>So'nggi yangiliklar</h1><span class="chiziq"></span></div>
+
+  <div class="qator">
+    {% for x in list_news %}
+    <a class="karta" href="{% url 'detail' x.pk %}">
+      <div class="rasm">{% if x.image %}<img src="{{ x.image.url }}" alt="{{ x.title }}">{% else %}<div class="rasmsiz">Yangilik.uz</div>{% endif %}</div>
+      <div class="matn">
+        <span class="belgi">{{ x.get_category_display }}</span><span class="vaqt">{{ x.created_at|date:"d.m.Y, H:i" }}</span>
+        <h2>{{ x.title }}</h2>
+        <p>{{ x.body|truncatewords:16 }}</p>
+        <span class="batafsil">Batafsil →</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="boshxabar">Bu bo'limda hozircha yangilik yo'q.<br><br><a class="qoshish" href="{% url 'create' %}">Yangilik kiritish</a></div>
+  {% endif %}
+</div>
+
+<footer>
+  <div class="ichki">
+    <div class="logo">Yangilik<span>.uz</span></div>
+    <p>O'zbekiston va jahon yangiliklari, tezkor va ishonchli.</p>
+    <div class="past"><span>© {% now "Y" %} Yangilik.uz</span><span>Bosh sahifa • Yangiliklar • Aloqa</span></div>
+  </div>
+</footer>
+
+
+<script>
+if (localStorage.getItem('rejim') === 'qorongi') {
+    document.body.classList.add('qorongi');
+}
+function rejim() {
+    document.body.classList.toggle('qorongi');
+    localStorage.setItem('rejim',
+        document.body.classList.contains('qorongi') ? 'qorongi' : 'yorug');
+}
+</script>
+</body>
+</html>

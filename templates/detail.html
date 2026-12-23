@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ detail_news.title }} — Yangilik.uz</title>
+<style>
+  :root{--fon:#eef2f8;--karta:#fff;--matn:#121826;--xira:#6b7486;--kok:#073b8f;--moviy:#1479ff;--qizil:#e91e35;--chiziq:#e5eaf3;--soya:0 18px 45px rgba(7,59,143,.13)}
+  body.qorongi{--fon:#080d18;--karta:#111a2b;--matn:#f3f6fc;--xira:#9aa7bd;--chiziq:#22314d;--soya:0 18px 45px rgba(0,0,0,.35)}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:radial-gradient(circle at top left,rgba(20,121,255,.16),transparent 34%),var(--fon);color:var(--matn);transition:.3s}
+  a{text-decoration:none;color:inherit}
+  .ichki{max-width:1220px;margin:0 auto;padding:0 16px}
+  header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--karta) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--chiziq)}
+  .bosh{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+  .logo{font-size:40px;font-weight:950;letter-spacing:-2px;color:var(--kok)}
+  body.qorongi .logo{color:#fff}
+  .logo span{color:var(--qizil)}
+  .ong{display:flex;gap:10px;align-items:center}
+  .rejim{width:44px;height:44px;border-radius:50%;border:1px solid var(--chiziq);background:var(--karta);color:var(--matn);cursor:pointer;font-size:19px}
+  .qoshish{background:linear-gradient(135deg,#ff334d,#b80f27);color:#fff;padding:13px 22px;border-radius:30px;font-weight:800;box-shadow:0 10px 24px rgba(233,30,53,.32)}
+  nav .ichki{display:flex;gap:9px;overflow-x:auto;padding:12px 16px}
+  nav a{padding:9px 17px;border-radius:30px;background:var(--karta);border:1px solid var(--chiziq);font-weight:700;font-size:15px;white-space:nowrap;transition:.2s}
+  nav a:hover,nav a.faol{background:linear-gradient(135deg,var(--kok),var(--moviy));color:#fff;border-color:transparent}
+  .maqola{max-width:860px;margin:36px auto 0;background:var(--karta);border:1px solid var(--chiziq);border-radius:26px;padding:40px;box-shadow:var(--soya)}
+  .orqaga{color:var(--moviy);font-weight:800;font-size:15px}
+  .belgi{display:inline-block;background:var(--qizil);color:#fff;padding:6px 13px;border-radius:30px;font-size:12px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;margin:24px 0 16px}
+  .vaqt{color:var(--xira);font-size:14px;margin-left:10px}
+  h1{font-size:40px;line-height:1.2;letter-spacing:-1px}
+  .rasm{margin:28px 0;border-radius:20px;overflow:hidden}
+  .rasm img{width:100%;max-height:500px;object-fit:cover;display:block}
+  .rasmsiz{height:320px;background:linear-gradient(135deg,#073b8f,#1479ff 55%,#e91e35);display:flex;align-items:center;justify-content:center;color:#fff;font-size:44px;font-weight:950;letter-spacing:-1px}
+  .matn{font-size:18px;line-height:1.85;color:var(--matn)}
+  .matn p{margin-bottom:18px}
+  .tugmalar{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px;padding-top:26px;border-top:1px solid var(--chiziq)}
+  .tugma{padding:13px 26px;border-radius:30px;font-weight:800;transition:.25s}
+  .tugma:hover{transform:translateY(-2px)}
+  .yangilash{background:linear-gradient(135deg,var(--kok),var(--moviy));color:#fff}
+  .ochirish{background:var(--karta);color:var(--qizil);border:2px solid var(--qizil)}
+  footer{background:#060d1c;color:#9fb0ca;margin-top:65px;padding:48px 0 30px}
+  footer .logo{color:#fff;font-size:34px}
+  footer p{margin-top:12px;line-height:1.65;font-size:14px}
+  footer .past{border-top:1px solid #1c2c47;margin-top:30px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+  @media(max-width:580px){.logo{font-size:30px}.qoshish{padding:11px 15px;font-size:14px}.maqola{padding:24px}h1{font-size:28px}.matn{font-size:16px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="ichki bosh">
+    <a class="logo" href="{% url 'list' %}">Yangilik<span>.uz</span></a>
+    <div class="ong">
+      <button class="rejim" onclick="rejim()" title="Qorong'i rejim">◐</button>
+      <a class="qoshish" href="{% url 'create' %}">+ Yangilik kiritish</a>
+    </div>
+  </div>
+  <nav><div class="ichki">
+    <a href="{% url 'list' %}">Bosh sahifa</a>
+    <a class="{% if detail_news.category == 'ozbekiston' %}faol{% endif %}" href="{% url 'list' %}?category=ozbekiston">O'zbekiston</a>
+    <a class="{% if detail_news.category == 'jahon' %}faol{% endif %}" href="{% url 'list' %}?category=jahon">Jahon</a>
+    <a class="{% if detail_news.category == 'iqtisodiyot' %}faol{% endif %}" href="{% url 'list' %}?category=iqtisodiyot">Iqtisodiyot</a>
+    <a class="{% if detail_news.category == 'sport' %}faol{% endif %}" href="{% url 'list' %}?category=sport">Sport</a>
+    <a class="{% if detail_news.category == 'texnologiya' %}faol{% endif %}" href="{% url 'list' %}?category=texnologiya">Texnologiya</a>
+    <a class="{% if detail_news.category == 'madaniyat' %}faol{% endif %}" href="{% url 'list' %}?category=madaniyat">Madaniyat</a>
+  </div></nav>
+</header>
+
+<div class="ichki">
+  <div class="maqola">
+    <a class="orqaga" href="{% url 'list' %}">← Bosh sahifaga qaytish</a>
+    <br>
+    <span class="belgi">{{ detail_news.get_category_display }}</span><span class="vaqt">{{ detail_news.created_at|date:"d.m.Y, H:i" }}</span>
+    <h1>{{ detail_news.title }}</h1>
+    <div class="rasm">
+      {% if detail_news.image %}<img src="{{ detail_news.image.url }}" alt="{{ detail_news.title }}">{% else %}<div class="rasmsiz">Yangilik.uz</div>{% endif %}
+    </div>
+    <div class="matn">{{ detail_news.body|linebreaks }}</div>
+    <div class="tugmalar">
+      <a class="tugma yangilash" href="{% url 'update' detail_news.pk %}">Yangilash</a>
+      <a class="tugma ochirish" href="{% url 'delete' detail_news.pk %}">O'chirish</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="ichki">
+    <div class="logo">Yangilik<span>.uz</span></div>
+    <p>O'zbekiston va jahon yangiliklari, tezkor va ishonchli.</p>
+    <div class="past"><span>© {% now "Y" %} Yangilik.uz</span><span>Bosh sahifa • Yangiliklar • Aloqa</span></div>
+  </div>
+</footer>
+
+
+<script>
+if (localStorage.getItem('rejim') === 'qorongi') {
+    document.body.classList.add('qorongi');
+}
+function rejim() {
+    document.body.classList.toggle('qorongi');
+    localStorage.setItem('rejim',
+        document.body.classList.contains('qorongi') ? 'qorongi' : 'yorug');
+}
+</script>
+</body>
+</html>

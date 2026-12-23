@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirish — Yangilik.uz</title>
+<style>
+  :root{--fon:#eef2f8;--karta:#fff;--matn:#121826;--xira:#6b7486;--kok:#073b8f;--moviy:#1479ff;--qizil:#e91e35;--chiziq:#e5eaf3;--maydon:#f7f9fd;--soya:0 18px 45px rgba(7,59,143,.13)}
+  body.qorongi{--fon:#080d18;--karta:#111a2b;--matn:#f3f6fc;--xira:#9aa7bd;--chiziq:#22314d;--maydon:#0b1424;--soya:0 18px 45px rgba(0,0,0,.35)}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:radial-gradient(circle at top left,rgba(20,121,255,.16),transparent 34%),var(--fon);color:var(--matn);transition:.3s;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+  .quti{width:100%;max-width:430px;background:var(--karta);border:1px solid var(--chiziq);border-radius:26px;padding:42px 38px;box-shadow:var(--soya);text-align:center}
+  .logo{font-size:38px;font-weight:950;letter-spacing:-2px;color:var(--kok)}
+  body.qorongi .logo{color:#fff}
+  .logo span{color:var(--qizil)}
+  h1{font-size:24px;margin:20px 0 6px}
+  .izoh{color:var(--xira);font-size:14px;margin-bottom:28px}
+  form{text-align:left}
+  form p{margin-bottom:18px}
+  label{display:block;font-weight:800;margin-bottom:8px;font-size:15px}
+  input{width:100%;padding:15px 17px;border:2px solid var(--chiziq);border-radius:15px;background:var(--maydon);color:var(--matn);font-size:16px;outline:none;transition:.2s}
+  input:focus{border-color:var(--moviy)}
+  .xato{background:rgba(233,30,53,.1);color:var(--qizil);padding:13px;border-radius:13px;font-weight:700;font-size:14px;margin-bottom:18px}
+  .kirish{width:100%;padding:16px;border:0;border-radius:16px;background:linear-gradient(135deg,var(--kok),var(--moviy));color:#fff;font-size:17px;font-weight:900;cursor:pointer;transition:.25s}
+  .kirish:hover{transform:translateY(-2px)}
+  .orqaga{display:inline-block;margin-top:22px;color:var(--moviy);font-weight:800;font-size:14px;text-decoration:none}
+</style>
+</head>
+<body>
+  <div class="quti">
+    <div class="logo">Yangilik<span>.uz</span></div>
+    <h1>Admin kirish</h1>
+    <p class="izoh">Yangilik kiritish uchun login va parolni yoz</p>
+    {% if form.errors %}<div class="xato">Login yoki parol xato</div>{% endif %}
+    <form method="post">
+      {% csrf_token %}
+      <p><label>Login</label>{{ form.username }}</p>
+      <p><label>Parol</label>{{ form.password }}</p>
+      <input type="hidden" name="next" value="{{ next }}">
+      <button class="kirish" type="submit">Kirish</button>
+    </form>
+    <a class="orqaga" href="{% url 'list' %}">← Bosh sahifaga qaytish</a>
+  </div>
+<script>
+if (localStorage.getItem('rejim') === 'qorongi') {
+    document.body.classList.add('qorongi');
+}
+</script>
+</body>
+</html>
